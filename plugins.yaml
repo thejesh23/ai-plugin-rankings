@@ -1895,3 +1895,15 @@ plugins:
       - claude-code
       - codex
     added: '2026-11-22'
+  - id: seo-skills
+    repo: Illyism/seo-skills
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-11-29'
+  - id: mcp-for-blender
+    repo: ahujasid/mcp-for-blender
+    assistants:
+      - claude-code
+    added: '2026-11-29'
