@@ -1907,3 +1907,48 @@ plugins:
     assistants:
       - claude-code
     added: '2026-11-29'
+  - id: claude-guardian-claude-guardian
+    repo: Claude-Guardian/Claude-Guardian
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: marketing-engineering-skills
+    repo: Ryze-AI-Adgent/marketing-engineering-skills
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: open-seo-mcp-claude-skills
+    repo: Ryze-AI-Adgent/open-seo-mcp-claude-skills
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: claude-animation-skills
+    repo: artemnovitckii/claude-animation-skills
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: tradingmcp
+    repo: atilaahmettaner/tradingmcp
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: resume-template
+    repo: devcelio/resume-template
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: safe-anything
+    repo: erkamyaman/safe-anything
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: unslop-anything
+    repo: erkamyaman/unslop-anything
+    assistants:
+      - claude-code
+    added: '2026-12-06'
+  - id: antialgorithm
+    repo: mankidev/antialgorithm
+    assistants:
+      - claude-code
+    added: '2026-12-06'
