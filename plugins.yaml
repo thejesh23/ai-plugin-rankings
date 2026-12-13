@@ -1952,3 +1952,38 @@ plugins:
     assistants:
       - claude-code
     added: '2026-12-06'
+  - id: voltagent-claude-code-skills
+    repo: VoltAgent/claude-code-skills
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-12-13'
+  - id: caliber-labs-ai-setup
+    repo: caliber-labs/ai-setup
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-12-13'
+  - id: claude-skills-founder
+    repo: emotixco/claude-skills-founder
+    assistants:
+      - claude-code
+    added: '2026-12-13'
+  - id: unslop
+    repo: heydamir/unslop
+    assistants:
+      - claude-code
+    added: '2026-12-13'
+  - id: bug-bounty-hunting-prompts
+    repo: mdpsec/bug-bounty-hunting-prompts
+    assistants:
+      - claude-code
+      - codex
+    added: '2026-12-13'
+  - id: ai-studio-skill
+    repo: scrolltide/ai-studio-skill
+    assistants:
+      - claude-code
+    added: '2026-12-13'
