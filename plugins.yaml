@@ -1987,3 +1987,40 @@ plugins:
     assistants:
       - claude-code
     added: '2026-12-13'
+  - id: myagentisschizophrenic
+    repo: AhmadHassan-BTed/MyAgentIsSchizophrenic
+    assistants:
+      - claude-code
+    added: '2026-12-20'
+  - id: icon-design
+    repo: Jaksenc/icon-design
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-12-20'
+  - id: awesome-llm-apps
+    repo: Shubhamsaboo/awesome-llm-apps
+    assistants:
+      - claude-code
+    added: '2026-12-20'
+  - id: explainer-video
+    repo: doorlessai/explainer-video
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-12-20'
+  - id: doorlessai-stickman-video-director
+    repo: doorlessai/stickman-video-director
+    assistants:
+      - claude-code
+      - codex
+    added: '2026-12-20'
+  - id: claude-council
+    repo: hex/claude-council
+    assistants:
+      - claude-code
+      - codex
+      - cursor
+    added: '2026-12-20'
