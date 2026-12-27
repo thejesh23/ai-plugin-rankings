@@ -2024,3 +2024,43 @@ plugins:
       - codex
       - cursor
     added: '2026-12-20'
+  - id: visualize
+    repo: Aaryan1524/Visualize
+    assistants:
+      - claude-code
+    added: '2026-12-27'
+  - id: youtube-automation-agent
+    repo: darkzOGx/youtube-automation-agent
+    assistants:
+      - claude-code
+    added: '2026-12-27'
+  - id: yichen-skills
+    repo: mcncarl/yichen-skills
+    assistants:
+      - claude-code
+      - codex
+    added: '2026-12-27'
+  - id: atlas
+    repo: papapitufo/atlas
+    assistants:
+      - claude-code
+    added: '2026-12-27'
+  - id: claude-trading-skills
+    repo: tradermonty/claude-trading-skills
+    assistants:
+      - claude-code
+    added: '2026-12-27'
+  - id: skills-manager
+    repo: xingkongliang/skills-manager
+    assistants:
+      - claude-code
+      - codex
+      - copilot
+      - cursor
+    added: '2026-12-27'
+  - id: oh-story
+    repo: zenstory-ai/oh-story
+    assistants:
+      - claude-code
+      - codex
+    added: '2026-12-27'
